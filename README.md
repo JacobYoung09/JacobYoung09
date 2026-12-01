@@ -8,7 +8,7 @@ I'm a T Level Digital student learning Digital Software Development.
 
 ## What I'm working on 
 
-- Nothing
+- My Portfolio
 
   
 
