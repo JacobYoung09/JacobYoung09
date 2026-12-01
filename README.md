@@ -1,16 +1,21 @@
-## Hi there I'm Jacob but my friends call me the alpha... 👋
+<p align="center">
+  <img src="https://raw.githubusercontent.com/{{username}}/{{username}}/output/pacman-contribution-graph.svg" alt="pacman contribution graph" width="100%" />
+</p>
 
-<!--
-**JacobYoung09/JacobYoung09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <strong>{{name}}</strong> · <em>{{tagline}}</em>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <code>HIGH SCORE · {{commit_count}}</code> ·
+  <code>STREAK · {{streak_days}}d</code> ·
+  <code>STAGE · {{current_stage}}</code>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### currently
+
+{{currently_paragraph}}
+
+[{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})
