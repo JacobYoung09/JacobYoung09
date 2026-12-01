@@ -23,4 +23,4 @@ I'm a T Level Digital student learning Digital Software Development.
 
 [LinkedIn](https://www.linkedin.com/in/jacob-young-111016375/)
 
-![local gif](John Pork GIF by Respective.gif)
+![Project demo](https://your-direct-link-here.gif)
